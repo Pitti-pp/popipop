@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Капееец это название оказывается</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #111111;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 60px 20px;
+            line-height: 1.6;
+        }
+
+        .header {
+            text-align: center;
+            max-width: 650px;
+            margin-bottom: 45px;
+        }
+
+        .header h1 {
+            font-size: 34px;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .header p {
+            font-size: 14px;
+            color: #555555;
+            margin-bottom: 20px;
+        }
+
+        .header .credit {
+            font-size: 13px;
+            color: #777777;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            width: 100%;
+            max-width: 850px;
+        }
+
+        .card {
+            aspect-ratio: 1 / 1;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding-top: 35px;
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: 700;
+            text-transform: uppercase;
+            text-align: center;
+        }
+        
+        .gray-dark   { background-color: #6e6e6e; }
+        .orange      { background-color: #e86815; }
+        .gray-medium { background-color: #7d7d7d; }
+        .green       { background-color: #84c200; }
+        .gray-light  { background-color: #8c8c8c; }
+        .turquoise   { background-color: #26c6b8; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>We'll help manage your business</h1>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa </p>
+        <div class="credit">Images from FreePic</div>
+    </div>
+
+    <div class="grid">
+        <div class="card gray-dark">Consultations</div>
+        <div class="card orange">Strategy</div>
+        <div class="card gray-medium">Investment</div>
+        <div class="card green">Marketing</div>
+        <div class="card gray-light">Startups</div>
+        <div class="card turquoise">Anti-Crisis</div>
+    </div>
+
+</body>
+</html>
